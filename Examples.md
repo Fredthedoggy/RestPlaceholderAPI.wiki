@@ -1,0 +1,1 @@
+## Example Usage of RestPlaceholderAPI in an External Application.
